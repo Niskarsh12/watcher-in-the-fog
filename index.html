@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watcher in the Fog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="640" height="640"></canvas>
+        <div id="ui-panel">
+            <h1>Watcher in the Fog</h1>
+            <p>Turn: <span id="turn-val">0</span></p>
+            <div id="status-message">Your turn.</div>
+
+            <div class="controls">
+                <p><strong>Move:</strong> WASD/Arrows</p>
+                <p><strong>Sprint:</strong> Shift + Move (moves 2 tiles, makes noise)</p>
+                <p><strong>Throw Stone:</strong> Click within line-of-sight</p>
+            </div>
+
+            <div id="ai-panel">
+                <h3>AI Mind</h3>
+                <div id="ai-action-text" style="color:#aaa; font-size:0.9em; margin-bottom: 5px;">Action: None</div>
+                <div id="ai-reasoning-text">"Waiting for game to begin..."</div>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
